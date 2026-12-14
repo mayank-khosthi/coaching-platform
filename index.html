@@ -1,0 +1,395 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitransh Academy - JEE, NEET & Foundation</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <a class="logo" href="#top">
+                Chitransh <b>.</b> Academy
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#why-us">Why Us</a></li>
+                <li><a href="#faculty">Faculty</a></li>
+                <li><a href="#results">Results</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+
+            <a href="#enquire" class="nav-btn">
+                Free Demo Class
+            </a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+        <div class="hero-content">
+
+            <div class="tagline">
+                Admission Open – New Batches Start 1 January
+            </div>
+
+            <h1>
+                Your Rank Is a Result of the Class,
+                <em>Not Luck.</em>
+            </h1>
+
+            <p>
+                Structured JEE, NEET and Foundation coaching
+                with small batches, daily doubt classes and
+                weekly tests that show exactly where you stand.
+            </p>
+
+            <a href="#enquire" class="btn">
+                Book a Free Demo Class
+            </a>
+
+            <a href="#courses" class="btn btn-line">
+                View Courses
+            </a>
+
+            <div class="pills">
+                <span>Batches of 30</span>
+                <span>Daily Doubt Sessions</span>
+                <span>Weekly Test Series</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats" id="results">
+        <div class="stats-g">
+
+            <div>
+                <strong>12+</strong>
+                <span>Years of Teaching</span>
+            </div>
+
+            <div>
+                <strong>4,500+</strong>
+                <span>Students Mentored</span>
+            </div>
+
+            <div>
+                <strong>1:20</strong>
+                <span>Faculty-Student Ratio</span>
+            </div>
+
+            <div>
+                <strong>96%</strong>
+                <span>Attendance in Batches</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="courses" id="courses">
+
+        <h2>Programs for Every Stage</h2>
+
+        <p>
+            Pick the track that matches your target and timeline.
+        </p>
+
+        <div class="course-container">
+
+            <!-- Foundation Course -->
+            <div class="course-card">
+
+                <small>CLASS 8–10</small>
+
+                <h3>Foundation</h3>
+
+                <p>
+                    Build strong concepts early in Mathematics,
+                    Science and Mental Ability.
+                </p>
+
+                <ul>
+                    <li>School syllabus aligned</li>
+                    <li>Olympiad preparation</li>
+                    <li>Monthly parent reviews</li>
+                </ul>
+
+                <a href="#enquire" class="btn">
+                    Enquire Now
+                </a>
+
+            </div>
+
+            <!-- JEE Course -->
+            <div class="course-card">
+
+                <small>CLASS 11–12 & DROPPER</small>
+
+                <h3>JEE Main & Advanced</h3>
+
+                <p>
+                    Full syllabus coverage with rigorous
+                    problem practice and mock examinations.
+                </p>
+
+                <ul>
+                    <li>Physics, Chemistry and Mathematics</li>
+                    <li>Regular mock tests</li>
+                    <li>Daily doubt sessions</li>
+                </ul>
+
+                <a href="#enquire" class="btn">
+                    Enquire Now
+                </a>
+
+            </div>
+
+            <!-- NEET Course -->
+            <div class="course-card">
+
+                <small>CLASS 11–12 & DROPPER</small>
+
+                <h3>NEET Preparation</h3>
+
+                <p>
+                    Comprehensive preparation for NEET
+                    with conceptual learning and practice.
+                </p>
+
+                <ul>
+                    <li>Physics, Chemistry and Biology</li>
+                    <li>Weekly test series</li>
+                    <li>NCERT-focused preparation</li>
+                </ul>
+
+                <a href="#enquire" class="btn">
+                    Enquire Now
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="courses" id="why-us">
+
+        <h2>Why Choose Chitransh Academy?</h2>
+
+        <div class="course-container">
+
+            <div class="course-card">
+                <h3>Expert Faculty</h3>
+                <p>Learn from experienced and dedicated teachers.</p>
+            </div>
+
+            <div class="course-card">
+                <h3>Small Batches</h3>
+                <p>Get personal attention and better guidance.</p>
+            </div>
+
+            <div class="course-card">
+                <h3>Regular Tests</h3>
+                <p>Track your progress through weekly examinations.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Demo Class Enquiry Form -->
+    <section class="courses" id="enquire">
+
+        <h2>Book Your Free Demo Class</h2>
+
+        <p>Fill in your details and our team will contact you.</p>
+
+        <form class="course-card" id="enquiryForm">
+
+            <label for="name">Student Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <br><br>
+
+            <label for="phone">Parent's Phone Number</label>
+            <input type="tel" id="phone"
+                   pattern="[0-9]{10}"
+                   maxlength="10"
+                   placeholder="10 digit number" required>
+
+            <br><br>
+
+            <label for="course">Select Course</label>
+            <select id="course" required>
+                <option value="">Select Course</option>
+                <option value="JEE">JEE Main & Advanced</option>
+                <option value="NEET">NEET</option>
+                <option value="Foundation">Foundation (Class 8–10)</option>
+            </select>
+
+            <br><br>
+
+            <label for="class">Current Class</label>
+            <select id="class" required>
+                <option value="">Select Class</option>
+                <option value="8">Class 8</option>
+                <option value="9">Class 9</option>
+                <option value="10">Class 10</option>
+                <option value="11">Class 11</option>
+                <option value="12">Class 12</option>
+                <option value="Dropper">Dropper</option>
+            </select>
+
+            <br><br>
+
+            <button type="submit" class="btn">
+                Request Callback
+            </button>
+
+            <p id="message"></p>
+
+        </form>
+
+    </section>
+
+    
+
+    <!-- FAQ Section -->
+    <section class="courses" id="faq">
+        
+<!-- Faculty Section -->
+<section class="courses faculty-section" id="faculty">
+
+    <h2>Meet Our Expert Faculty</h2>
+
+    <p>
+        Learn from experienced educators dedicated to
+        helping students achieve academic excellence.
+    </p>
+
+    <div class="course-container faculty-container">
+
+        <!-- Faculty 1 -->
+        <div class="course-card faculty-card">
+            <img src="images/faculty1.jpg"
+                 alt="Amit Sharma - Mathematics Faculty">
+
+            <h3>Dr. Amit Sharma</h3>
+            <span class="subject">Mathematics Faculty</span>
+
+            <p><strong>Education:</strong> M.Sc. Mathematics, B.Ed.</p>
+            <p><strong>Experience:</strong> 8+ Years</p>
+
+            <p>
+                Specializes in JEE Mathematics,
+                problem-solving and advanced concepts.
+            </p>
+        </div>
+
+        <!-- Faculty 2 -->
+        <div class="course-card faculty-card">
+            <img src="images/faculty2.jpg"
+                 alt="Rahul Verma - Physics Faculty">
+
+            <h3>Rahul Verma</h3>
+            <span class="subject">Physics Faculty</span>
+
+            <p><strong>Education:</strong> M.Sc. Physics, B.Ed.</p>
+            <p><strong>Experience:</strong> 7+ Years</p>
+
+            <p>
+                Focuses on conceptual clarity,
+                numerical problems and JEE Physics.
+            </p>
+        </div>
+
+        <!-- Faculty 3 -->
+        <div class="course-card faculty-card">
+            <img src="images/faculty3.jpg"
+                 alt="Neha Gupta - Chemistry Faculty">
+
+            <h3>Neha Gupta</h3>
+            <span class="subject">Chemistry Faculty</span>
+
+            <p><strong>Education:</strong> M.Sc. Chemistry, B.Ed.</p>
+            <p><strong>Experience:</strong> 6+ Years</p>
+
+            <p>
+                Expert in Organic, Inorganic and
+                Physical Chemistry.
+            </p>
+        </div>
+
+        <!-- Faculty 4 -->
+        <div class="course-card faculty-card">
+            <img src="images/faculty4.jpg"
+                 alt="Pooja Mishra - Biology Faculty">
+
+            <h3>Pooja Mishra</h3>
+            <span class="subject">Biology Faculty</span>
+
+            <p><strong>Education:</strong> M.Sc. Zoology, B.Ed.</p>
+            <p><strong>Experience:</strong> 6+ Years</p>
+
+            <p>
+                Specializes in NCERT Biology
+                and NEET preparation.
+            </p>
+        </div>
+
+        <!-- Faculty 5 -->
+        <div class="course-card faculty-card">
+            <img src="images/faculty5.jpg"
+                 alt="Sandeep Singh - Foundation Faculty">
+
+            <h3>Sandeep Singh</h3>
+            <span class="subject">Foundation Faculty</span>
+
+            <p><strong>Education:</strong> M.Sc. Science, B.Ed.</p>
+            <p><strong>Experience:</strong> 5+ Years</p>
+
+            <p>
+                Guides foundation students in
+                Mathematics and Science.
+            </p>
+        </div>
+
+    </div>
+</section>
+<h2>frequently Asked Questions</h2>
+
+        <p>Contact our academy for details about courses and admissions.</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            &copy; 2026 Chitransh Academy.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+    <!-- Basic Form Validation -->
+    <script>
+        const form = document.getElementById("enquiryForm");
+
+        form.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const name = document.getElementById("name").value;
+            const message = document.getElementById("message");
+
+            message.textContent =
+                "Thank you, " + name + "! Your details have been received.";
+        });
+    </script>
+
+</body>
+</html>
